@@ -1,0 +1,4 @@
+prior,mean,lo_2.5%,hi_97.5%,rhat,divergences,converged
+sceptical sd=2,-0.457,-1.946,1.069,1.0004708643510951,0,True
+REGISTERED sd=10,-0.522,-2.151,1.087,1.0013272006452287,0,True
+loose sd=50,-0.51,-2.094,1.13,1.0020531478442098,0,True
